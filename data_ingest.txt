@@ -1,1 +1,6 @@
 New data is added.
+data bricks is very good.
+pysaprk run on data bricks.
+it is used for large data processing ,which data contains billions and trilloons of records.
+it is used world wide.
+most companies now moved to cloud techonlogy.
