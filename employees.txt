@@ -7,3 +7,9 @@ Employee ID: 102
 Employee Name: Kumar
 Department: HR
 Salary: 25000
+
+
+Employee ID: 103
+Employee Name: Suresh
+Department: Finance
+Salary: 35000
