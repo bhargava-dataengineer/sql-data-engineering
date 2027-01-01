@@ -1,0 +1,16 @@
+BANK: ABC BANK
+
+CUSTOMER_ID: C101
+NAME: Ravi Kumar
+BRANCH: Bengaluru
+ACCOUNT_TYPE: Savings
+
+CUSTOMER_ID: C102
+NAME: Suresh Reddy
+BRANCH: Hyderabad
+ACCOUNT_TYPE: Current
+
+CUSTOMER_ID: C103
+NAME: Priya Sharma
+BRANCH: Chennai
+ACCOUNT_TYPE: Savings
