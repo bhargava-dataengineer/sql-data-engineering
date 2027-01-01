@@ -14,3 +14,8 @@ CUSTOMER_ID: C103
 NAME: Priya Sharma
 BRANCH: Chennai
 ACCOUNT_TYPE: Savings
+
+CUSTOMER_ID: C104
+NAME: Arjun Rao
+BRANCH: Mumbai
+ACCOUNT_TYPE: Savings
