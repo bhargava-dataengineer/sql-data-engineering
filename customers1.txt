@@ -7,3 +7,7 @@ CITY: Bengaluru
 CUSTOMER ID: C102
 NAME: Suresh
 CITY: Hyderabad
+
+CUSTOMER ID: C103
+NAME: Priya
+CITY: Chennai
