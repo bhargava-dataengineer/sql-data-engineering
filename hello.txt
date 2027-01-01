@@ -1,1 +1,4 @@
-git hello world
+git hello world.
+pyhon is good programming language.
+it is world wide is used.
+it is simple to learn compare to other programming languages.
