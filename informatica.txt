@@ -1,1 +1,8 @@
-informatica power center is basic etl tool. 
+informatica power center is basic etl tool.
+informatica power center process medium amount of data.
+informatica power center has now considerd as old etl tool.
+it is developed by infrmatica company.
+it one of the best etl tool next to ,abinitio and talend.
+world wide use poweer center.
+now the demand of the power center is reduced
+it is swift to cloud technologies'
