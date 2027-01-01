@@ -1,0 +1,1 @@
+informatica power center is basic etl tool.
